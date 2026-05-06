@@ -1,0 +1,94 @@
+graph Towns {
+Patchhall
+Abhampton
+Creech_Rollcote
+Nether_Grosster
+Middle_Broomworth
+Water_Ozcott
+Higgencester
+Greater_Rosstead
+Noslow
+Low_Hilport
+Stoke_Ledwater
+Marsh_Porthead
+Leykirk
+Much_Tetlow
+Hook_Ogbourne
+Nabcester
+Ash_Bowlock
+Nailhythe
+Russelside
+Lockcombe
+East_Paxhampton
+Great_Pedcliff
+Ferry_Picklefont
+Creech_Fickleforth
+East_Tammond
+Fowlcester
+Saxholt
+Water_Powthorpe
+Down_Batterholt
+Hook_Perbottom
+Poorbridge
+Stoke_Lockminster
+Fowlbeck
+  Saxholt -- Marsh_Porthead
+  Creech_Fickleforth -- Nabcester
+  Hook_Ogbourne -- Saxholt [color="black:black"]
+  Leykirk -- Noslow [color="black:black"]
+  Higgencester -- Lockcombe [color="black:black"]
+  Higgencester -- Noslow [color="black:black"]
+  Much_Tetlow -- Marsh_Porthead
+  Nabcester -- Hook_Perbottom [color="black:black"]
+  Leykirk -- Nabcester
+  Fowlbeck -- Much_Tetlow [color="black:black"]
+  Greater_Rosstead -- Poorbridge
+  East_Tammond -- Nether_Grosster [color="black:black"]
+  Marsh_Porthead -- Creech_Fickleforth [color="black:black"]
+  Water_Ozcott -- Much_Tetlow
+  Hook_Ogbourne -- Noslow [color="black:black"]
+  East_Tammond -- Fowlcester [color="black:black"]
+  Saxholt -- Hook_Ogbourne [color="black:black"]
+  Noslow -- Fowlbeck [color="black:black"]
+  East_Paxhampton -- Poorbridge [color="black:black"]
+  Creech_Fickleforth -- Noslow [color="black:black"]
+  Noslow -- Nabcester
+  Much_Tetlow -- Nabcester
+  Fowlbeck -- Noslow [color="black:black"]
+  Nether_Grosster -- Hook_Ogbourne [color="black:black"]
+  Noslow -- Higgencester [color="black:black"]
+  Great_Pedcliff -- Fowlcester
+  Nether_Grosster -- Leykirk [color="black:black"]
+  Hook_Ogbourne -- Higgencester
+  Saxholt -- Water_Ozcott [style="dashed"]
+  Much_Tetlow -- Hook_Perbottom [color="black:black"]
+  Marsh_Porthead -- Down_Batterholt [color="black:black"]
+  Middle_Broomworth -- Marsh_Porthead [color="black:black"]
+  Creech_Rollcote -- Nether_Grosster
+  Down_Batterholt -- Creech_Fickleforth
+  Down_Batterholt -- Much_Tetlow
+  Much_Tetlow -- Noslow
+  Much_Tetlow -- Abhampton [color="black:black"]
+  Stoke_Lockminster -- Nabcester [color="black:black"]
+  Middle_Broomworth -- Leykirk
+  Noslow -- Marsh_Porthead
+  Fowlbeck -- Middle_Broomworth [color="black:black"]
+  Middle_Broomworth -- Much_Tetlow
+  Creech_Fickleforth -- Stoke_Lockminster
+  Noslow -- Creech_Fickleforth [color="black:black"]
+  Nether_Grosster -- Lockcombe [color="black:black"]
+  Noslow -- Leykirk [color="black:black"]
+  Middle_Broomworth -- Fowlbeck [color="black:black"]
+  Saxholt -- Hook_Perbottom
+  Leykirk -- Higgencester [color="black:black"]
+  Nabcester -- Fowlbeck [color="black:black"]
+  Lockcombe -- Hook_Ogbourne
+  Lockcombe -- Nether_Grosster [color="black:black"]
+  Marsh_Porthead -- Nabcester
+  Middle_Broomworth -- Nabcester
+  Noslow -- Stoke_Lockminster [color="black:black"]
+  Poorbridge -- East_Paxhampton [color="black:black"]
+  Much_Tetlow -- Fowlbeck [color="black:black"]
+  Hook_Perbottom -- Abhampton
+  Hook_Ogbourne -- Nether_Grosster [color="black:black"]
+}

@@ -1,0 +1,13 @@
+e. Appropriate use of the Observer Pattern
+There are two observer interfaces called MessageObserver and NewDayObserver.
+
+MessageObserver deals with message output. ConsoleOutput is the class respsonsible for terminal output, printing all passed messages to the terminal. FileLogger is responsible for writing Towns and Railways to simoutput.dot.
+
+NewDayObserver deals with updating towns and railways everyday. This is achieved through CivilisationObserver. It contains three methods. updateStockpiledGoods() iterates through each town to add their population to the stockpiled goods. transportGoods() iterates through each town, and transports goods as appropriate. Finally, updateRails() iterates through the railways map to update towns to call constructionChange(), decrementing the constrDays for each railway. Each method is called in the update() method.
+
+f. Appropriate use of the State Pattern
+The State Pattern is used to help with railways, to identify whether a railway is initially being built (SingleConstructionState), a single railway (SingleTrackState), being duplicated (DualConstructionState) or has been duplicated (DualTrackState) and goods can be transported both ways. The State Pattern is quite simple, in that there is only one action that is shared by all states, constructionChange().
+
+To change from a construction state to a completed state, 5 days must have passed. In Railway, a field is called constrDays which is set to 4 to represent the remaining days for construction. Once it reaches 0, 5 days have passed and the state changes to either SingleTrackState or DualTrackState, depending if the railway is initially being built or duplicated. The trigger for a SingleTrackState to enter DualConstructionState is when the program says that the railway is being duplicated. constructionChange() is used by changing the state and reset the constrDays to 4.
+
+The States help in transporting goods in Town. If the day is even, if the Railway's townA is the same as the current town and the current state is either SingleTrackState or DualConstructionState, goods are transported. Otherwise townB will transport goods. If the state is DualTrackState, goods are transported by both towns.
